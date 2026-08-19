@@ -1,0 +1,9 @@
+﻿branch_id,branch_name,city,region,branch_type
+1,Mumbai Andheri,Mumbai,West,Urban
+2,Delhi Connaught,Delhi,North,Urban
+3,Bengaluru Whitefield,Bengaluru,South,Urban
+4,Pune Hinjewadi,Pune,West,Urban
+5,Chennai Anna Nagar,Chennai,South,Urban
+6,Jaipur Malviya Nagar,Jaipur,North,Semi-Urban
+7,Lucknow Gomti Nagar,Lucknow,North,Semi-Urban
+8,Nagpur Civil Lines,Nagpur,Central,Semi-Urban
